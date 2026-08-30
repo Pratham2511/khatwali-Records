@@ -253,3 +253,5 @@ Contacts integration needs permissions already declared in manifest:
 - If person/category behavior changes, update both dashboard grouping and person ledger routing/filtering.
 - After any web changes intended for APK, always run build and cap sync before Android Studio rebuild.
 - Keep OAuth URLs consistent across Supabase, Google Cloud, and Android manifest deep links.
+
+Made with ❤ and too much coffee.
